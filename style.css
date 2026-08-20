@@ -1,0 +1,450 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@400;500;700&display=swap');
+
+
+:root {
+    --branco: #deded2;
+
+    --cor-de-fundo: #171914;
+
+    --fundo-senha: #30332b;
+
+    --fundo-texto: #252821;
+
+    --borda: #c8c8bc;
+
+    --borda-escura: #686b61;
+
+    --texto: #deded2;
+
+    --texto-secundario: #a7a89d;
+
+    --hover: #45483e;
+
+    --roboto: 'Roboto', sans-serif;
+
+    --roboto-mono: 'Roboto Mono', monospace;
+}
+
+
+/* ==============================
+   GERAL
+   ============================== */
+
+* {
+    font-weight: 400;
+
+    box-sizing: border-box;
+}
+
+
+/* ==============================
+   BODY
+   ============================== */
+
+body {
+    color: var(--texto);
+
+    background-color: var(--cor-de-fundo);
+
+    font-family: var(--roboto);
+
+    margin: 0;
+
+    padding: 0;
+}
+
+
+/* ==============================
+   LABEL
+   ============================== */
+
+label {
+    font-family: var(--roboto-mono);
+
+    font-size: 20px;
+
+    color: var(--texto);
+}
+
+
+/* ==============================
+   TÍTULO PRINCIPAL
+   ============================== */
+
+.titulo-principal {
+    font-family: var(--roboto-mono);
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    color: var(--branco);
+
+    letter-spacing: 1px;
+}
+
+
+/* ==============================
+   TÍTULO SECUNDÁRIO
+   ============================== */
+
+.titulo-secundario {
+    font-size: 24px;
+
+    font-weight: 400;
+
+    color: var(--texto-secundario);
+}
+
+
+/* ==============================
+   TÍTULO
+   ============================== */
+
+.conteudo-titulo {
+    text-align: center;
+
+    margin-top: 80px;
+}
+
+
+/* ==============================
+   SENHA
+   ============================== */
+
+.conteudo-senha {
+    margin-top: 80px;
+
+    background: var(--fundo-senha);
+
+    padding: 24px;
+
+    border: 2px solid var(--borda);
+
+    border-radius: 6px;
+}
+
+
+/* ==============================
+   CAMPO DA SENHA
+   ============================== */
+
+#campo-senha {
+    background-color: var(--fundo-senha);
+
+    border: none;
+
+    color: var(--branco);
+
+    font-family: var(--roboto-mono);
+
+    font-size: 40px;
+
+    font-weight: 700;
+
+    width: 70%;
+
+    border-radius: 4px;
+}
+
+
+#campo-senha:focus {
+    outline: none;
+}
+
+
+/* ==============================
+   CONTEÚDO
+   ============================== */
+
+.conteudo {
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   PARÂMETROS
+   ============================== */
+
+.parametro {
+    background-color: var(--fundo-texto);
+
+    border: 2px solid var(--borda);
+
+    border-radius: 6px;
+
+    margin-top: 32px;
+
+    padding: 24px;
+}
+
+
+/* ==============================
+   TÍTULO DOS PARÂMETROS
+   ============================== */
+
+.parametro-titulo {
+    font-family: var(--roboto-mono);
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: var(--branco);
+}
+
+
+/* ==============================
+   TÍTULO DAS SENHAS
+   ============================== */
+
+.parametro-senha__titulo {
+    font-size: 24px;
+
+    font-weight: 700;
+
+    color: var(--branco);
+}
+
+
+/* ==============================
+   COLUNA
+   ============================== */
+
+.parametro-coluna__senha {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+
+/* ==============================
+   PARÂMETRO
+   ============================== */
+
+.parametro-senha {
+    width: 50%;
+
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   BOTÕES + / -
+   ============================== */
+
+.parametro-senha-botoes {
+    display: flex;
+
+    justify-content: center;
+}
+
+
+.parametro-senha__botao {
+    background-color: var(--fundo-texto);
+
+    color: var(--branco);
+
+    border: 2px solid var(--borda);
+
+    border-radius: 4px;
+
+    padding: 24px;
+
+    font-family: var(--roboto-mono);
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+/* BOTÃO AO PASSAR O MOUSE */
+
+.parametro-senha__botao:hover {
+    background-color: var(--hover);
+}
+
+
+/* BOTÃO PRESSIONADO */
+
+.parametro-senha__botao:active {
+    background-color: var(--borda);
+
+    color: var(--cor-de-fundo);
+}
+
+
+/* ==============================
+   NÚMERO DE CARACTERES
+   ============================== */
+
+.parametro-senha__texto {
+    padding: 24px;
+
+    border-top: 2px solid var(--borda);
+
+    border-bottom: 2px solid var(--borda);
+
+    margin: 0;
+
+    font-size: 24px;
+
+    font-family: var(--roboto-mono);
+
+    font-weight: 700;
+
+    color: var(--branco);
+
+    text-align: center;
+}
+
+
+/* ==============================
+   CHECKBOX
+   ============================== */
+
+.checkbox {
+    width: 20px;
+
+    height: 20px;
+
+    cursor: pointer;
+
+    accent-color: var(--borda);
+}
+
+
+/* ==============================
+   BARRA DE FORÇA
+   ============================== */
+
+.barra {
+    background-color: var(--fundo-senha);
+
+    height: 30px;
+
+    width: 100%;
+
+    border: 2px solid var(--borda);
+
+    border-radius: 4px;
+
+    overflow: hidden;
+}
+
+
+/* ==============================
+   FORÇA
+   ============================== */
+
+.forca {
+    height: 30px;
+
+    position: relative;
+
+    bottom: 30px;
+
+    border-radius: 2px;
+}
+
+
+/* ==============================
+   SENHA FRACA
+   ============================== */
+
+.fraca {
+    width: 25%;
+
+    background-color: #744b48;
+}
+
+
+/* ==============================
+   SENHA MÉDIA
+   ============================== */
+
+.media {
+    width: 50%;
+
+    background-color: #777052;
+}
+
+
+/* ==============================
+   SENHA FORTE
+   ============================== */
+
+.forte {
+    width: 100%;
+
+    background-color: #65705a;
+}
+
+
+/* ==============================
+   TEXTOS DA FORÇA
+   ============================== */
+
+.parametro-senha-textos {
+    display: flex;
+
+    justify-content: space-between;
+
+    color: var(--texto-secundario);
+
+    font-family: var(--roboto-mono);
+
+    font-size: 13px;
+}
+
+
+/* ==============================
+   ENTROPIA
+   ============================== */
+
+.entropia {
+    color: var(--texto-secundario);
+
+    font-family: var(--roboto-mono);
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   RODAPÉ
+   ============================== */
+
+.rodape {
+    padding: 24px;
+
+    color: var(--texto-secundario);
+
+    text-align: center;
+
+    font-family: var(--roboto-mono);
+
+    font-size: 12px;
+}
+
+
+/* ==============================
+   RESPONSIVIDADE
+   ============================== */
+
+@media screen and (min-width: 768px) {
+
+    .parametro-coluna__senha {
+        flex-direction: row;
+    }
+
+}
